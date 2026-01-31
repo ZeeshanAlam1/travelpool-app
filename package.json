@@ -1,0 +1,28 @@
+{
+  "name": "travelpool-app",
+  "version": "1.0.0",
+  "description": "A modern web application for sharing travel journeys and splitting costs",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000"
+  },
+  "keywords": [
+    "travel",
+    "carpool",
+    "rideshare",
+    "cost-sharing",
+    "group-travel",
+    "travel-app"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/travelpool-app.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/travelpool-app/issues"
+  },
+  "homepage": "https://github.com/yourusername/travelpool-app#readme"
+}
